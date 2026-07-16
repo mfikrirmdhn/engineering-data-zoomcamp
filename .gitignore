@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# PostgreSQL
+01_infrastructure/docker_and_postgres/ny_taxi_postgres_data/
+
+ny_taxi_postgres_data/
+
+# Dataset
+*.csv
+*.csv.gz
+output.csv.gz
+
+# Jupyter
+.ipynb_checkpoints/
